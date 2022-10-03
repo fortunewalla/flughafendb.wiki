@@ -166,6 +166,8 @@ mysql>describe booking;
 | price        | decimal(10,2) | NO   |     | NULL    |                |                                                      
 +--------------+---------------+------+-----+---------+----------------+                                                      
 5 rows in set (0.00 sec)                                                                                                      
+
+-- no translation seems required
 ```
 #### Table `employee`
 ```sql
@@ -190,6 +192,8 @@ mysql>describe employee;
 | password     | char(32)                                                           | YES  |     | NULL    |                | 
 +--------------+--------------------------------------------------------------------+------+-----+---------+----------------+ 
 15 rows in set (0.00 sec)                                                                                                     
+
+-- `sex` needs change from m,w to m,f. Also `department` needs translation of enum('Marketing','Buchhaltung','Management','Logistik','Flugfeld')
 ```
 #### Table `flight`
 ```sql
