@@ -320,4 +320,5 @@ mysql> describe weatherdata;
 +---------------+-------------------------------------------------------------------------------------------------------------------------------------------+------+-----+---------+-------+
 9 rows in set (0.10 sec)
 
+-- column `weather` enum('Nebel-Schneefall','Schneefall','Regen','Regen-Schneefall','Nebel-Regen','Nebel-Regen-Gewitter','Gewitter','Nebel','Regen-Gewitter') DEFAULT NULL, needs to be translated.
 ```
