@@ -171,7 +171,7 @@ mysql>describe booking;
 
 -- no translation seems required
 ```
-#### Table `employee` TRANSLATED
+#### Table `employee` FULLY TRANSLATED
 ```sql
 mysql>describe employee;                                                                                                                              
 +--------------+--------------------------------------------------------------------+------+-----+---------+----------------+ 
@@ -195,7 +195,7 @@ mysql>describe employee;
 +--------------+--------------------------------------------------------------------+------+-----+---------+----------------+ 
 15 rows in set (0.00 sec)                                                                                                     
 
--- `sex` needs change from m,w to m,f. Also `department` needs translation of enum('Marketing','Buchhaltung','Management','Logistik','Flugfeld')
+-- `department` needs translation of enum('Marketing','Buchhaltung','Management','Logistik','Flugfeld')
 ```
 #### Table `flight`
 ```sql
