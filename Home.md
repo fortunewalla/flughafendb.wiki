@@ -211,6 +211,8 @@ mysql> describe flight;
 | airplane_id | int      | NO   | MUL | NULL    |                |                                                            
 +-------------+----------+------+-----+---------+----------------+                                                            
 8 rows in set (0.01 sec)                                                                                                      
+
+-- no translation seems required
 ```
 #### Table `flight_log`
 ```sql
@@ -238,6 +240,8 @@ mysql>describe flight_log;
 | comment         | varchar(200) | YES  |     | NULL    |       |                                                             
 +-----------------+--------------+------+-----+---------+-------+                                                             
 18 rows in set (0.00 sec)                                                                                                     
+
+-- no translation seems required
 ```
 #### Table `flightschedule`
 ```sql
@@ -260,6 +264,8 @@ mysql>describe flightschedule;
 | sunday     | tinyint(1) | YES  |     | 0       |       |                                                                    
 +------------+------------+------+-----+---------+-------+                                                                    
 13 rows in set (0.00 sec)                                                                                                     
+
+-- no translation seems required
 ```
 #### Table `passenger`
 ```sql                                                                                                                              
@@ -273,6 +279,8 @@ mysql> describe passenger;
 | lastname     | varchar(100) | NO   |     | NULL    |                | 
 +--------------+--------------+------+-----+---------+----------------+ 
 4 rows in set (0.00 sec)                                                
+
+-- no translation seems required
 ```
 #### Table `passengerdetails`
 ```sql
@@ -291,6 +299,8 @@ mysql>describe passengerdetails;
 | telephoneno  | varchar(30)  | YES  |     | NULL    |       |          
 +--------------+--------------+------+-----+---------+-------+          
 9 rows in set (0.00 sec)                                                
+
+-- `sex` needs change from m,w to m,f.
 ```
 #### Table `weatherdata`
 ```sql
