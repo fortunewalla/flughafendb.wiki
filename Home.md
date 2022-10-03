@@ -36,7 +36,7 @@ mysql> show tables;
 14 rows in set (0.00 sec)
 ```
 
-#### Table `weatherdata`
+#### Table `airline`
 
  ```bash
 mysql> describe airline;
@@ -48,8 +48,21 @@ mysql> describe airline;
 | airlinename  | varchar(30) | YES  |     | NULL    |                |                                                        
 | base_airport | smallint    | NO   | MUL | NULL    |                |                                                        
 +--------------+-------------+------+-----+---------+----------------+                                                        
-4 rows in set (0.01 sec)                                                                                                      
+4 rows in set (0.01 sec)
 
+-- As seen below, the airline name field length of 30 is insufficient at this stage.
+
+mysql> select iata, airlinename from airline limit 3;
++------+----------------------+
+| iata | airlinename          |
++------+----------------------+
+| AF   | Afghanistan Airlines |
+| AL   | Albania Airlines     |
+| AM   | American Samoa Airli |
++------+----------------------+                                                                                                      
+```
+#### Table `airplane`
+```sql
 mysql>describe airplane;                                                                                                                              
 +-------------+--------------------+------+-----+---------+----------------+                                                  
 | Field       | Type               | Null | Key | Default | Extra          |                                                  
@@ -60,7 +73,9 @@ mysql>describe airplane;
 | airline_id  | int                | NO   |     | NULL    |                |                                                  
 +-------------+--------------------+------+-----+---------+----------------+                                                  
 4 rows in set (0.00 sec)                                                                                                      
-
+```
+#### Table `airplane_type`
+```sql
 mysql>describe airplane_type;                                                                                                                              
 +-------------+-------------+------+-----+---------+----------------+                                                         
 | Field       | Type        | Null | Key | Default | Extra          |                                                         
@@ -70,7 +85,9 @@ mysql>describe airplane_type;
 | description | text        | YES  |     | NULL    |                |                                                         
 +-------------+-------------+------+-----+---------+----------------+                                                         
 3 rows in set (0.00 sec)                                                                                                      
-
+```
+#### Table `airport`
+```sql
 mysql>describe airport;                                                                                                                              
 +------------+-------------+------+-----+---------+----------------+                                                          
 | Field      | Type        | Null | Key | Default | Extra          |                                                          
@@ -81,7 +98,9 @@ mysql>describe airport;
 | name       | varchar(50) | NO   | MUL | NULL    |                |                                                          
 +------------+-------------+------+-----+---------+----------------+                                                          
 4 rows in set (0.00 sec)                                                                                                      
-
+```
+#### Table `airport_geo`
+```sql
 mysql>describe airport_geo;                                                                                                                              
 +-------------+---------------+------+-----+---------+-------+                                                                
 | Field       | Type          | Null | Key | Default | Extra |                                                                
@@ -95,7 +114,9 @@ mysql>describe airport_geo;
 | geolocation | point         | NO   | MUL | NULL    |       |                                                                
 +-------------+---------------+------+-----+---------+-------+                                                                
 7 rows in set (0.00 sec)                                                                                                      
-
+```
+#### Table `airport_reachable`
+```sql
 mysql>describe airport_reachable;                                                                                                                              
 +------------+------+------+-----+---------+-------+                                                                          
 | Field      | Type | Null | Key | Default | Extra |                                                                          
@@ -104,7 +125,9 @@ mysql>describe airport_reachable;
 | hops       | int  | YES  |     | NULL    |       |                                                                          
 +------------+------+------+-----+---------+-------+                                                                          
 2 rows in set (0.01 sec)                                                                                                      
-
+```
+#### Table `booking`
+```sql
 mysql>describe booking;                                                                                                                              
 +--------------+---------------+------+-----+---------+----------------+                                                      
 | Field        | Type          | Null | Key | Default | Extra          |                                                      
@@ -116,7 +139,9 @@ mysql>describe booking;
 | price        | decimal(10,2) | NO   |     | NULL    |                |                                                      
 +--------------+---------------+------+-----+---------+----------------+                                                      
 5 rows in set (0.00 sec)                                                                                                      
-
+```
+#### Table `employee`
+```sql
 mysql>describe employee;                                                                                                                              
 +--------------+--------------------------------------------------------------------+------+-----+---------+----------------+ 
 | Field        | Type                                                               | Null | Key | Default | Extra          | 
@@ -138,7 +163,9 @@ mysql>describe employee;
 | password     | char(32)                                                           | YES  |     | NULL    |                | 
 +--------------+--------------------------------------------------------------------+------+-----+---------+----------------+ 
 15 rows in set (0.00 sec)                                                                                                     
-
+```
+#### Table `flight`
+```sql
 mysql> describe flight;                                                                                                                              
 +-------------+----------+------+-----+---------+----------------+                                                            
 | Field       | Type     | Null | Key | Default | Extra          |                                                            
@@ -153,7 +180,9 @@ mysql> describe flight;
 | airplane_id | int      | NO   | MUL | NULL    |                |                                                            
 +-------------+----------+------+-----+---------+----------------+                                                            
 8 rows in set (0.01 sec)                                                                                                      
-
+```
+#### Table `flight_log`
+```sql
 mysql>describe flight_log;                                                                                                                              
 +-----------------+--------------+------+-----+---------+-------+                                                             
 | Field           | Type         | Null | Key | Default | Extra |                                                             
@@ -178,7 +207,9 @@ mysql>describe flight_log;
 | comment         | varchar(200) | YES  |     | NULL    |       |                                                             
 +-----------------+--------------+------+-----+---------+-------+                                                             
 18 rows in set (0.00 sec)                                                                                                     
-
+```
+#### Table `flightschedule`
+```sql
 mysql>describe flightschedule;                                                                                                                              
 +------------+------------+------+-----+---------+-------+                                                                    
 | Field      | Type       | Null | Key | Default | Extra |                                                                    
@@ -198,7 +229,9 @@ mysql>describe flightschedule;
 | sunday     | tinyint(1) | YES  |     | 0       |       |                                                                    
 +------------+------------+------+-----+---------+-------+                                                                    
 13 rows in set (0.00 sec)                                                                                                     
-                                                                                                                              
+```
+#### Table `passenger`
+```sql                                                                                                                              
 mysql> describe passenger;                    
 +--------------+--------------+------+-----+---------+----------------+ 
 | Field        | Type         | Null | Key | Default | Extra          | 
@@ -209,7 +242,9 @@ mysql> describe passenger;
 | lastname     | varchar(100) | NO   |     | NULL    |                | 
 +--------------+--------------+------+-----+---------+----------------+ 
 4 rows in set (0.00 sec)                                                
-
+```
+#### Table `passengerdetails`
+```sql
 mysql>describe passengerdetails;                                                                        
 +--------------+--------------+------+-----+---------+-------+          
 | Field        | Type         | Null | Key | Default | Extra |          
@@ -225,7 +260,9 @@ mysql>describe passengerdetails;
 | telephoneno  | varchar(30)  | YES  |     | NULL    |       |          
 +--------------+--------------+------+-----+---------+-------+          
 9 rows in set (0.00 sec)                                                
-
+```
+#### Table `weatherdata`
+```sql
 mysql> describe weatherdata;
 +---------------+-------------------------------------------------------------------------------------------------------------------------------------------+------+-----+---------+-------+
 | Field         | Type                                                                                                                                      | Null | Key | Default | Extra |
