@@ -84,7 +84,28 @@ mysql>describe airplane_type;
 | identifier  | varchar(50) | YES  | MUL | NULL    |                |                                                         
 | description | text        | YES  |     | NULL    |                |                                                         
 +-------------+-------------+------+-----+---------+----------------+                                                         
-3 rows in set (0.00 sec)                                                                                                      
+3 rows in set (0.00 sec)
+
+-- Some columns like `identifier` which contains values like Ultraleichtflugzeug, Flugboot seem to need translation. Also columns like `description`.
+
+mysql> select distinct identifier from airplane_type limit 11; 
++---------------------+                                        
+| identifier          |                                        
++---------------------+                                        
+| Concorde            |                                        
+| Tupolew Tu-144      |                                        
+| Ultraleichtflugzeug |                                        
+| Flugboot            |                                        
+| Dornier Do X        |                                        
+| Airbus A380         |                                        
+| Airbus A310         |                                        
+| Bristol Brabazon    |                                        
+| Boeing B-377        |                                        
+| Antonow An-225      |                                        
+| Antonow An-124      |                                        
++---------------------+                                        
+11 rows in set (0.00 sec)                                      
+                                                                                                      
 ```
 #### Table `airport`
 ```sql
