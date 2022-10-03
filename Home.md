@@ -284,7 +284,7 @@ mysql> describe passenger;
 
 -- no translation seems required
 ```
-#### Table `passengerdetails`
+#### Table `passengerdetails` FULLY TRANSLATED
 ```sql
 mysql>describe passengerdetails;                                                                        
 +--------------+--------------+------+-----+---------+-------+          
