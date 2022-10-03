@@ -73,6 +73,8 @@ mysql>describe airplane;
 | airline_id  | int                | NO   |     | NULL    |                |                                                  
 +-------------+--------------------+------+-----+---------+----------------+                                                  
 4 rows in set (0.00 sec)                                                                                                      
+
+-- no translation seems required
 ```
 #### Table `airplane_type`
 ```sql
@@ -169,7 +171,7 @@ mysql>describe booking;
 
 -- no translation seems required
 ```
-#### Table `employee`
+#### Table `employee` TRANSLATED
 ```sql
 mysql>describe employee;                                                                                                                              
 +--------------+--------------------------------------------------------------------+------+-----+---------+----------------+ 
@@ -302,7 +304,7 @@ mysql>describe passengerdetails;
 
 -- `sex` needs change from m,w to m,f.
 ```
-#### Table `weatherdata`
+#### Table `weatherdata` FULLY TRANSLATED
 ```sql
 mysql> describe weatherdata;
 +---------------+-------------------------------------------------------------------------------------------------------------------------------------------+------+-----+---------+-------+
