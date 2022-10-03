@@ -119,6 +119,8 @@ mysql>describe airport;
 | name       | varchar(50) | NO   | MUL | NULL    |                |                                                          
 +------------+-------------+------+-----+---------+----------------+                                                          
 4 rows in set (0.00 sec)                                                                                                      
+
+-- no translation seems required
 ```
 #### Table `airport_geo`
 ```sql
@@ -135,6 +137,8 @@ mysql>describe airport_geo;
 | geolocation | point         | NO   | MUL | NULL    |       |                                                                
 +-------------+---------------+------+-----+---------+-------+                                                                
 7 rows in set (0.00 sec)                                                                                                      
+
+-- no translation seems required
 ```
 #### Table `airport_reachable`
 ```sql
@@ -146,6 +150,8 @@ mysql>describe airport_reachable;
 | hops       | int  | YES  |     | NULL    |       |                                                                          
 +------------+------+------+-----+---------+-------+                                                                          
 2 rows in set (0.01 sec)                                                                                                      
+
+-- no translation seems required
 ```
 #### Table `booking`
 ```sql
