@@ -1,5 +1,19 @@
 Welcome to the flughafendb wiki!
 
+References for understanding the database:
+https://dev.mysql.com/doc/airportdb/en/
+https://dev.mysql.com/doc/heatwave/en/airportdb-quickstart.html
+https://dev.mysql.com/doc/heatwave/en/heatwave-quickstarts.html
+https://www.youtube.com/watch?v=ppolVUzOBSQ
+
+https://dev.mysql.com/doc/heatwave/en/heatwave-machine-learning.html
+
+625MB SIZE of .ZIP file:
+https://downloads.mysql.com/docs/airport-db.zip 
+
+Another one:
+https://github.com/chen-zhu/Airport-database/blob/chenzhu1/ER-Diagram.png
+
 1) Strategy to use this database fully in English.
 2) English Schema has parts in German instead of fully English
 3) Small Database is in German only
